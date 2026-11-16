@@ -29,4 +29,8 @@ For Customer,
 * Update role from 'customer' to 'admin' in MongoDB database manually
 
 -----
-**Deployment URL:**
+
+**EC2 Deployment URL:**
+Instance ID:i-0a7ce53170182b7f6
+Instance name: n12950734_Tour
+Public URL(when deployed) : http://i54.252.14.105
